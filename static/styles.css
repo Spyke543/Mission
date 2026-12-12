@@ -1,0 +1,110 @@
+/* Mission styles */
+
+p {
+    font-size: 20px;
+
+}
+
+body {
+    background-color: #fffff5;
+}
+
+nav {
+    display: flex;
+    width: 97.5%;
+    background-color: #727272;
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+/*    position: fixed; */
+}
+
+a {
+    margin: 5px;
+    padding: 7px;
+    color: white;
+    text-decoration: none;
+}
+
+.current-link {
+    background-color: #C7C8CC;
+    color: black;
+    border-radius: 10px;
+}
+
+details {
+    width: 40%;
+    background-color: lightblue;
+    font-size: 20px;
+    margin: 15px;
+    padding: 15px;
+}
+
+/*aside {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    word-spacing: 0.16em;
+    display: block;
+    width: 35%;
+    overflow: wrap;
+    float: right;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    border: 4px black solid;
+    border-radius: 10px;
+}
+*/
+
+.map-layout {
+  display: flex;
+  align-items: stretch; /* Makes the key match the map's exact height */
+  gap: 2rem;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.map-key {
+  flex: 0 0 220px; /* Never shrinks below 220px wide, never grows wider */
+  font-size: 24px;
+  border-style: double;
+  border-width: 5px;
+  padding: 1rem;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* Reduces the huge default browser indent on bullet lists */
+.map-key ul {
+  padding-left: 1.25rem;
+  margin: 0.5rem 0 0;
+}
+
+.map-stage {
+  flex: 0 1 auto;
+}
+
+.map-stage img {
+  display: block;
+  border-style: double;
+  border-width: 5px;
+  max-width: 100%;
+  max-height: 75vh;
+  width: auto;
+  height: auto;
+  box-sizing: border-box;
+}
+
+/* Stack cleanly on narrow screens so nothing gets squished */
+@media (max-width: 800px) {
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .map-stage img {
+    margin: 0 auto;
+    max-width: 95%;
+    max-height: none;
+  }
+}
