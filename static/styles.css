@@ -108,3 +108,13 @@ details {
     max-height: none;
   }
 }
+
+.card {
+  border-style: double;
+  width: 500px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: antiquewhite;
+}
